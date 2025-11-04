@@ -1,0 +1,2 @@
+# Reflection
+Please provide a brief overview of your plan and teamwork, highlighting what went well, areas for improvement, and the adjustments you made, including the reasons and timing behind those changes. Include the main problems you addressed during the retrospectives and the action items you decided on.

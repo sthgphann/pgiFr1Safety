@@ -1,0 +1,74 @@
+# Before you change anything in this file get an idea what it does and read
+# - https://about.gitlab.com/blog/2020/12/10/basics-of-gitlab-ci-updated/
+# - artifacts https://docs.gitlab.com/ee/ci/jobs/job_artifacts.html
+
+stages:
+  - build
+  - deploy
+
+variables:
+  # must be a public project to be accessible by ci
+  DOCKER_REGISTRY_MKDOCS: "registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs-tmp:latest"
+  DOCKER_REGISTRY_FLUTTER_WEB: "registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-flutter-web-tmp:latest"
+
+# Jobs
+
+# build-android-app:
+#   stage: build
+#   image:
+#     name: ${DOCKER_REGISTRY_FLUTTER_WEB}
+#   before_script:
+#     - cd app
+#     - flutter pub get
+#   script:
+#     - flutter build apk --release 
+#   artifacts:
+#     paths:
+#       - app/build/app/outputs/flutter-apk/app-release.apk
+
+# Build Flutter Web (with href fix)
+build-web-app:
+  stage: build
+  image:
+    name: ${DOCKER_REGISTRY_FLUTTER_WEB}
+  before_script:
+    - cd app
+    - flutter pub get
+    - sed -i '/<\head>/i\<base href="$FLUTTER_BASE_HREF">' web/index.html
+  script:
+    - flutter build web --base-href /app/
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  artifacts:
+    paths:
+      - app/build/web
+
+# Build MkDocs documentation
+build-mkdocs:
+  stage: build
+  image:
+    name: ${DOCKER_REGISTRY_MKDOCS}
+  before_script:
+    - mkdocs --version
+  script:
+    - mkdocs build --strict --verbose --clean 
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  artifacts:
+    paths:
+      - public/docs
+
+# Deploy to GitLab Pages (Web + MkDocs)
+pages:
+  stage: deploy
+  script:
+    # copy the web-app to public only if it exists, i.e. app/build/web/index.html exists (test: https://linuxhandbook.com/bash-test-command/)
+    - test -f app/build/web/index.html && cp -r -v app/build/web public/app || true
+  needs:
+    - job: build-mkdocs
+    - job: build-web-app
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  artifacts:
+    paths:
+      - public
