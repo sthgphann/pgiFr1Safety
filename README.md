@@ -113,7 +113,18 @@ graph LR
 docker run -p 0.0.0.0:8000:8000 -v ${PWD}:/home -w /home -it registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs:latest mkdocs serve --dev-addr=0.0.0.0:8000
 ```
 
-
 # Vision
-- Nachts sicher
+
+- Nachts sicher unterwegs
+- Frühzeitige Prävention statt zu späte Reaktion
+- Community
+- Sichere Städte
+
+## Elevator Pitch
+
+Immer mehr Menschen fühlen sich unsicher, wenn sie nachts alleine sind. Besonders in Großstädten bekommt man fast täglich von neuen Vorfällen mit, aber trotzdem fehlt uns die Information, *wo* genau es gefährlich werden kann.
+
+Unsere App ermöglicht es Nutzer*Innen, Orte, an denen sie sich unsicher gefühlt haben, in einer Community zu teilen. Diese Orte werden in Echtzeit auf einer interaktiven Karte markiert und sichtbar gemacht. So entsteht ein Netzwerk aus Menschen, welche sich gegenseitig schützen.
+
+Seinen Standort mit Menschen zu teilen, ist keine Neuerfindung. Doch unsere App zielt darauf ab Nutzer*Innen zu warnen, *bevor* es zu einem möglichen Vorfall kommen kann.
 
