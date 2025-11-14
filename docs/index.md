@@ -1,8 +1,8 @@
 <link rel="stylesheet" href="assets/extra_styles.css" />
 
-# Project Documentation Night by Safety
+# Project Documentation 
 
-!!! abstract "App Name"
+!!! abstract "NightSafety"
     For [our target customer], who [customer’s need], the [product] is a [product category or description] that [unique benefits and selling points]. Unlike [competitors or current methods], our product [main differentiators]​. [@vision]
 
 ## Details
