@@ -12,6 +12,8 @@ On the top left the user can open a menubar, where the user can login into his a
 On the top appbar is the name and/or the logo of the app.
 On the top right is nothing so far.
 
+![firstPaperPrototype_1](images\paperprototype\before\firstPaperPrototype_1.JPG)
+
 #### Flaws
 
 ### Paper Prototype 2
