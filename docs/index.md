@@ -1,6 +1,6 @@
 <link rel="stylesheet" href="assets/extra_styles.css" />
 
-# Project Documentation
+# Project Documentation Night by Safety
 
 !!! abstract "App Name"
     For [our target customer], who [customer’s need], the [product] is a [product category or description] that [unique benefits and selling points]. Unlike [competitors or current methods], our product [main differentiators]​. [@vision]
@@ -12,7 +12,7 @@ Sharing your location with others is not a new invention. But our app aims to wa
 
 
 ## MVP
-# Main Features: 
+### Main Features: 
 - share your location
 - mark the danger zone
 - communtiy based
