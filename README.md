@@ -1,6 +1,6 @@
 # PGI
 
-![Build Status](<project-path>/badges/main/pipeline.svg)
+![Build Status](https://code.fbi.h-da.de/pgi/pgi-project/pgi-25-26/pgiFr1-Safety/badges/main/pipeline.svg)
 
 This repo
 
@@ -13,10 +13,10 @@ This repo
 
 ## Pages
 
-- [check your docs](https://<pages-path>/docs/)
+- [check your docs](https://pgifr1-safety-dffa44.h-da.io/docs/)
   - example syntax is provided in docs/1-Design.md
   - further syntax see [mkdocs-material](https://squidfunk.github.io/mkdocs-material/reference/)
-- [check the app](https://<pages-path>/app/)
+- [check the app](https://pgifr1-safety-dffa44.h-da.io/app/)
 
 ## Getting started
 
