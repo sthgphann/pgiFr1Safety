@@ -6,6 +6,12 @@ Document your design process, from paper prototypes to figma and screenshots of 
 
 ### Paper Prototype 1
 
+The startscreen and most visable part is an interactable map, which the user can move around and zoom-in and -out.
+The Map shows the current position of the user, marks from other users and how the regions of the map are affected depending on the number (or status) of marks of other users.
+On the top left the user can open a menubar, where the user can login into his account and change their app settings.
+On the top appbar is the name and/or the logo of the app.
+On the top right is nothing so far.
+
 #### Flaws
 
 ### Paper Prototype 2
