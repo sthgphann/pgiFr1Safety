@@ -23,6 +23,8 @@ Sharing your location with others is not a new invention. But our app aims to wa
 ## Links
 Add important resources/links here.
 
+- link to [custom-marker](https://marketplace.flutterflow.io/item/zeSFD2KlIXUOfcXYwi1e)
+
 ## App
 - link to [app](https://<pages-path>/app/)
 
