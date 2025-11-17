@@ -25,7 +25,17 @@ Darüber liegt der Button „Markierung/Anmerkung“, der das Pop-up-Fenster „
 
 ![firstPaperPrototype_2](/assets/images/paperprototype/before/firstPaperPrototype_1.JPG)
 
+![firstPaperPrototype_2](/assets/images/paperprototype/before/firstPaperPrototype_2.JPG)
+
+### Tasks for our Testuser
+
+1. Add a marker
+2. Add a picture to your marker
+3. View all markers in your area
+4. Comment on a specific marker
+
 #### Flaws
+- !!! Noch Flaws eintragen
 
 ### Paper Prototype 2
 

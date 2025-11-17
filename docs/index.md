@@ -3,7 +3,7 @@
 # Project Documentation 
 
 !!! abstract "NightSafety"
-    For [our target customer], who [customer’s need], the [product] is a [product category or description] that [unique benefits and selling points]. Unlike [competitors or current methods], our product [main differentiators]​. [@vision]
+    For people who are scarred to go out alone at night, who [customer’s need], the [product] is a [product category or description] that [unique benefits and selling points]. Unlike [competitors or current methods], our product [main differentiators]​. [@vision]
 
 ## Details
 More and more people feel unsafe when they are alone at night. Especially in big cities, we hear about new incidents almost every day, but we still lack information about exactly where it can be dangerous.
@@ -22,6 +22,8 @@ Sharing your location with others is not a new invention. But our app aims to wa
 
 ## Links
 Add important resources/links here.
+
+- link to the [custom marker library](https://marketplace.flutterflow.io/item/zeSFD2KlIXUOfcXYwi1e) used for adding markers to a map
 
 ## App
 - link to [app](https://<pages-path>/app/)

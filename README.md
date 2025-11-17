@@ -110,7 +110,7 @@ graph LR
 - In a terminal run
 
 ```
-docker run -p 0.0.0.0:8000:8000 -v ${PWD}:/home -w /home -it registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs:latest mkdocs serve --dev-addr=0.0.0.0:8000
+docker run -p 0.0.0.0:8000:8000 -v ${PWD}:/home -w /home -it registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs:latest mkdocs serve --dev-addr=0.0.0.0:8000 --livereload
 ```
 
 # Vision
