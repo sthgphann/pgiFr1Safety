@@ -19,25 +19,48 @@ Rechts neben der Anzeigeleiste befindet sich ein „+“-Button, der ein Menü m
 – Kommentar: Ergänzen einer textlichen Anmerkung
 – Bearbeiten: Ändern zuvor erstellter Einträge
 
-Darüber liegt der Button „Markierung/Anmerkung“, der das Pop-up-Fenster „Markierungen in der Nähe“ öffnet. Dieses zeigt die nächstgelegenen Markierungen anderer Benutzer an.
+Oberhalb des „+“-Buttons befindet sich der Button „Markierung/Anmerkung“. Er öffnet das Pop-up-Fenster „Markierungen in der Nähe“, das die nächstgelegenen Markierungen anderer Nutzer in einer kompakten Schnellansicht darstellt. In dieser Ansicht werden nur die grundlegenden Informationen angezeigt.
 
-![firstPaperPrototype_1](/assets/images/paperprototype/before/firstPaperPrototype_2.JPG)
+Falls diese Kurzinfos nicht ausreichen, kann der Benutzer über den Button „Mehr Markierungen“ eine erweiterte, detaillierte Liste aufrufen. Dort steht zusätzlich ein „Filter“-Button zur Verfügung, mit dem die Markierungen nach bestimmten Kriterien sortiert oder eingegrenzt werden können.
 
-![firstPaperPrototype_2](/assets/images/paperprototype/before/firstPaperPrototype_1.JPG)
+Beim Antippen einer Markierung (sowohl in der Schnellansicht als auch in der erweiterten Liste) wird der Benutzer zu einem Detailfenster weitergeleitet. Dieses zeigt alle von anderen Benutzern eingetragenen Informationen an: Die genaue Straße, den Zustand des markierten Ortes (z. B. „überfüllter Ort“), den Ersteller der Markierung sowie den Zeitpunkt der Erstellung.
+Andere Nutzer können auf diesen Beitrag mithilfe vorgegebener Symbole wie einem „✓“ oder einem „X“ reagieren. Zusätzlich enthält dieses Fenster einen Chatbereich, in dem alle Benutzer Kommentare zur jeweiligen Markierung hinterlassen können.
+
+![firstPaperPrototype_1](/assets/images/paperprototype/before/firstPaperPrototype_1.JPG)
 
 ![firstPaperPrototype_2](/assets/images/paperprototype/before/firstPaperPrototype_2.JPG)
 
 ### Tasks for our Testuser
 
-1. Add a marker
-2. Add a picture to your marker
-3. View all markers in your area
-4. Comment on a specific marker
+1. Setze eine Markierung auf die Karte.
+2. Füge deiner Markierung ein Bild hinzu.
+3. Schaue dir die Markierungen anderer Nutzer in deiner Umgebung an.
+4. Kommentiere eine Markierung eines anderen Nutzer.
 
 #### Flaws
-- !!! Noch Flaws eintragen
+
+Das Menü, das nach dem Drücken des „+“-Buttons erscheint, erwies sich im Test als wenig intuitiv und funktional nicht eindeutig.
+
+Testperson 1 setzte zunächst über den „Hinzufügen“-Button erfolgreich eine Markierung auf der Karte. Anschließend sollte ein Bild zu dieser Markierung hinzugefügt werden. Allerdings war unklar, wie dieser Schritt auszuführen ist:
+Es blieb offen, ob die Testperson auf die gesetzte Markierung tippen oder erneut den „+“-Button öffnen und dort „Bild hinzufügen“ auswählen sollte. Beide Vorgehensweisen wirkten unlogisch.
+Beim Antippen der Markierung öffnete sich kein weiteres Fenster, das diesen Vorgang unterstützt hätte. Hätte man stattdessen erneut das Menü über den „+“-Button genutzt, wäre der „Hinzufügen“-Button erneut verwirrend gewesen, da er eher das Setzen einer neuen Markierung andeutet.
+Das erneute Drücken des „+“-Buttons vermittelte zudem nicht den Eindruck, dass sich dadurch ein Bild zu der bereits existierenden Markierung hinzufügen ließe, da der Fokus klar auf dem Erstellen eines neuen Eintrags lag.
+
+Testperson 2 stieß auf dieselben Schwierigkeiten. Zusätzlich wurde kritisiert, dass mehrere „Zurück“-Buttons fehlen, um sich innerhalb der verschiedenen Fenster und Pop-up-Ebenen problemlos rückwärts navigieren zu können.
 
 ### Paper Prototype 2
+
+Für den zweiten Paper Prototype wurde das Fenster, das sich nach dem Drücken des „+“-Buttons öffnet, grundlegend überarbeitet. Es wurde in ein übersichtliches Pop-up-Fenster umgestaltet und inhaltlich neu strukturiert.
+
+Zunächst kann der Nutzer nun einen Typ der Markierung auswählen. Dies soll sowohl die Lesbarkeit der Karte verbessern als auch zusätzliche Filtermöglichkeiten bieten. Anschließend trägt der Benutzer den Titel sowie eine Beschreibung der Markierung ein.
+Bilder können flexibel hinzugefügt werden, entweder durch direktes Fotografieren oder durch das Auswählen aus der eigenen Galerie.
+Erst nach einer finalen Bestätigung über den „Hinzufügen“-Button wird die Markierung am aktuellen Standort des Benutzers auf der Karte platziert.
+Zudem wurde in allen Fenstern, die zuvor keinen „Zurück“-Button besaßen, ein entsprechter Navigationsbutton ergänzt, um eine intuitivere Bedienung zu gewährleisten.
+Beim Antippen der eigenen Markierung öffnet sich ein Fenster, das dem Detailfenster der Markierungen anderer Benutzer sehr ähnlich ist. Zusätzlich steht hier jedoch ein „Bearbeiten“-Button zur Verfügung, mit dem Nutzer ihre eigenen Markierungen bei Bedarf korrigieren oder aktualisieren können.
+
+![secondPaperPrototype_1](/assets/images/paperprototype/before/secondPaperPrototype_1.jpg)
+
+![secondPaperPrototype_2](/assets/images/paperprototype/before/secondPaperPrototype_2.jpg)
 
 #### Flaws
 
