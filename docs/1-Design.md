@@ -30,6 +30,10 @@ Andere Nutzer können auf diesen Beitrag mithilfe vorgegebener Symbole wie einem
 
 ![firstPaperPrototype_2](/assets/images/paperprototype/before/firstPaperPrototype_2.JPG)
 
+![firstPaperPrototype_Startscreen_Detail](/assets/images/paperprototype/before/firstPaperPrototype_3.jpg)
+
+![firstPaperPrototype_Menubar](/assets/images/paperprototype/before/firstPaperPrototype_4.jpg)
+
 ### Tasks for our Testuser
 
 1. Setze eine Markierung auf die Karte.
