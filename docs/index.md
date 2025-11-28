@@ -18,7 +18,7 @@ Zwar ist das Teilen des eigenen Standorts keine neue Erfindung. Doch unsere App 
 - Teile deinen Standort
 - Markiere Gefahrenzonen
 - Community based - Von der Community für die Community
-- Füge deiner Markierung Bilder hinzu
+- Füge deiner Markierung Information & Bilder hinzu
 - Reagiere oder hinterlasse ein Kommentar auf andere Markierungen für zusätzliche Hinweise
 
 
