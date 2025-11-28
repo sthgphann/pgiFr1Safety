@@ -97,6 +97,8 @@ Zusätzlich steht hier jedoch ein **„Bearbeiten“-Button** zur Verfügung, mi
 
 ## Figma Prototype
 
+[Figma Prototype](https://www.figma.com/proto/98RcvlcoqXw3yw3dc0cTKt/pgiFr1-Safety?node-id=0-1&t=9FRrj6Stl2H2SYak-1)
+
 ![figmaPrototypeÜbersicht](/assets/images/figma/figmaPrototypeÜbersicht.png) 
 ![figmaPrototype](assets/images/figma/figmaPrototype.png) 
 ![figmaPrototype_1](assets/images/figma/figmaPrototype_1.png) 
