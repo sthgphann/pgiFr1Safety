@@ -6,18 +6,20 @@
     For people who are scarred to go out alone at night, who [customer’s need], the [product] is a [product category or description] that [unique benefits and selling points]. Unlike [competitors or current methods], our product [main differentiators]​. [@vision]
 
 ## Details
-More and more people feel unsafe when they are alone at night. Especially in big cities, we hear about new incidents almost every day, but we still lack information about exactly where it can be dangerous.
-Our app allows users to share places where they have felt unsafe with a community. These places are marked and made visible in real time on an interactive map. This creates a network of people who protect each other.
-Sharing your location with others is not a new invention. But our app aims to warn users before a potential incident can occur.
+Immer mehr Menschen fühlen sich unsicher, wenn sie nachts allein unterwegs sind. Besonders in Großstädten hören wir beinahe täglich von neuen Vorfällen – doch es fehlt weiterhin an präzisen Informationen darüber, wo es tatsächlich gefährlich werden kann.
+
+Unsere App ermöglicht es den Nutzerinnen und Nutzern, Orte zu teilen, an denen sie sich unwohl oder bedroht gefühlt haben. Diese Bereiche werden markiert und in Echtzeit auf einer interaktiven Karte sichtbar gemacht. So entsteht ein lebendiges Netzwerk aus Menschen, die einander schützen und unterstützen.
+
+Zwar ist das Teilen des eigenen Standorts keine neue Erfindung. Doch unsere App verfolgt ein innovatives Ziel: Sie soll Nutzerinnen und Nutzer warnen, bevor ein potenzieller Vorfall überhaupt geschehen kann.
 
 
 ## MVP
 ### Main Features: 
-- share your location
-- mark the danger zone
-- communtiy based
-- add pictures to the mark
-- add a comment to the mark
+- Teile deinen Standort
+- Markiere Gefahrenzonen
+- Community based - Von der Community für die Community
+- Füge deiner Markierung Bilder hinzu
+- Reagiere oder hinterlasse ein Kommentar auf andere Markierungen für zusätzliche Hinweise
 
 
 ## Links

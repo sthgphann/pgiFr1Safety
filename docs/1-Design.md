@@ -96,8 +96,15 @@ Zusätzlich steht hier jedoch ein **„Bearbeiten“-Button** zur Verfügung, mi
 ### Final Paper Prototype
 
 ## Figma Prototype
-Just upload screenshots to assets/images and show them here.
+
+![figmaPrototypeÜbersicht](/assets/images/figma/figmaPrototypeÜbersicht.png) 
+![figmaPrototype](assets/images/figma/figmaPrototype.png) 
+![figmaPrototype_1](assets/images/figma/figmaPrototype_1.png) 
+![figmaPrototype_2](assets/images/figma/figmaPrototype_2.png) 
+![figmaPrototype_3](assets/images/figma/figmaPrototype_3.png) 
 
 ### Components
+
+![figmaComponents](assets/images/figma/figmaComponents.png) 
 
 ### Prototype
