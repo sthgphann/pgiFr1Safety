@@ -3,7 +3,7 @@
 # Project Documentation 
 
 !!! abstract "WayR"
-   Für Menschen, die sich davor fürchten, nachts allein hinauszugehen, die [Bedürfnis des Kunden], ist das [Produkt] ein [Produktkategorie oder Beschreibung], das [einzigartige Vorteile und Verkaufsargumente] bietet. Im Gegensatz zu [Wettbewerbern oder aktuellen Methoden] unterscheidet sich unser Produkt durch [Hauptunterscheidungsmerkmale]. [@Vision]
+Für Menschen, die sich davor fürchten, nachts allein hinauszugehen, die [Bedürfnis des Kunden], ist das [Produkt] ein [Produktkategorie oder Beschreibung], das [einzigartige Vorteile und Verkaufsargumente] bietet. Im Gegensatz zu [Wettbewerbern oder aktuellen Methoden] unterscheidet sich unser Produkt durch [Hauptunterscheidungsmerkmale]. [@Vision]
 
 ## Details
 Immer mehr Menschen fühlen sich unsicher, wenn sie nachts allein unterwegs sind. Besonders in Großstädten hören wir beinahe täglich von neuen Vorfällen – doch es fehlt weiterhin an präzisen Informationen darüber, wo es tatsächlich gefährlich werden kann.
