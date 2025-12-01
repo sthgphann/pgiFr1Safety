@@ -1,4 +1,4 @@
-package com.mycompany.helloworld
+package com.mycompany.wayrproject
 
 import io.flutter.embedding.android.FlutterActivity
 

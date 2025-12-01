@@ -5,14 +5,20 @@ import 'package:go_router/go_router.dart';
 import 'package:page_transition/page_transition.dart';
 import 'package:provider/provider.dart';
 
+import '/backend/schema/structs/index.dart';
+
 import '/main.dart';
-import '/flutter_flow/flutter_flow_theme.dart';
-import '/flutter_flow/lat_lng.dart';
-import '/flutter_flow/place.dart';
+import 'package:ff_theme/flutter_flow/flutter_flow_theme.dart';
+import 'package:ff_commons/flutter_flow/lat_lng.dart';
+import 'package:ff_commons/flutter_flow/place.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import 'serialization_util.dart';
+import "package:supabase_google_map_library_s065pd/backend/schema/structs/index.dart"
+    as supabase_google_map_library_s065pd_data_schema;
 
 import '/index.dart';
+import 'package:supabase_google_map_library_s065pd/index.dart'
+    as $supabase_google_map_library_s065pd;
 
 export 'package:go_router/go_router.dart';
 export 'serialization_util.dart';
@@ -35,25 +41,52 @@ class AppStateNotifier extends ChangeNotifier {
   }
 }
 
-GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
-      initialLocation: '/',
-      debugLogDiagnostics: true,
-      refreshListenable: appStateNotifier,
-      navigatorKey: appNavigatorKey,
-      errorBuilder: (context, state) => HomePageWidget(),
-      routes: [
-        FFRoute(
-          name: '_initialize',
-          path: '/',
-          builder: (context, _) => HomePageWidget(),
-        ),
-        FFRoute(
-          name: HomePageWidget.routeName,
-          path: HomePageWidget.routePath,
-          builder: (context, params) => HomePageWidget(),
-        )
-      ].map((r) => r.toRoute(appStateNotifier)).toList(),
-    );
+GoRouter createRouter(AppStateNotifier appStateNotifier) {
+  $supabase_google_map_library_s065pd.initializeRoutes(
+    homePageWidgetName: 'supabase_google_map_library_s065pd.HomePage',
+    homePageWidgetPath: '/homePage_supabase-google-map-library-s065pd',
+  );
+
+  return GoRouter(
+    initialLocation: '/',
+    debugLogDiagnostics: true,
+    refreshListenable: appStateNotifier,
+    navigatorKey: appNavigatorKey,
+    errorBuilder: (context, state) => NavBarPage(),
+    routes: [
+      FFRoute(
+        name: '_initialize',
+        path: '/',
+        builder: (context, _) => NavBarPage(),
+      ),
+      FFRoute(
+        name: HomePageWidget.routeName,
+        path: HomePageWidget.routePath,
+        builder: (context, params) => params.isEmpty
+            ? NavBarPage(initialPage: 'HomePage')
+            : HomePageWidget(),
+      ),
+      FFRoute(
+        name: ListPagTestWidget.routeName,
+        path: ListPagTestWidget.routePath,
+        builder: (context, params) => params.isEmpty
+            ? NavBarPage(initialPage: 'ListPagTest')
+            : ListPagTestWidget(),
+      ),
+      FFRoute(
+        name: TestHaiWidget.routeName,
+        path: TestHaiWidget.routePath,
+        builder: (context, params) => TestHaiWidget(),
+      ),
+      FFRoute(
+        name: $supabase_google_map_library_s065pd.HomePageWidget.routeName,
+        path: $supabase_google_map_library_s065pd.HomePageWidget.routePath,
+        builder: (context, params) =>
+            $supabase_google_map_library_s065pd.HomePageWidget(),
+      )
+    ].map((r) => r.toRoute(appStateNotifier)).toList(),
+  );
+}
 
 extension NavParamExtensions on Map<String, String?> {
   Map<String, String> get withoutNulls => Map.fromEntries(
@@ -122,6 +155,7 @@ class FFParameters {
     String paramName,
     ParamType type, {
     bool isList = false,
+    StructBuilder<T>? structBuilder,
   }) {
     if (futureParamValues.containsKey(paramName)) {
       return futureParamValues[paramName];
@@ -139,6 +173,7 @@ class FFParameters {
       param,
       type,
       isList,
+      structBuilder: structBuilder,
     );
   }
 }
