@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '/backend/schema/structs/index.dart';
 import "package:supabase_google_map_library_s065pd/backend/schema/structs/index.dart"
     as supabase_google_map_library_s065pd_data_schema;
+import 'backend/supabase/supabase.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'flutter_flow/flutter_flow_util.dart';
 

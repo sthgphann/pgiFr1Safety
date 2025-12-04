@@ -7,6 +7,8 @@ import 'package:provider/provider.dart';
 
 import '/backend/schema/structs/index.dart';
 
+import '/backend/supabase/supabase.dart';
+
 import '/main.dart';
 import 'package:ff_theme/flutter_flow/flutter_flow_theme.dart';
 import 'package:ff_commons/flutter_flow/lat_lng.dart';
@@ -44,7 +46,7 @@ class AppStateNotifier extends ChangeNotifier {
 GoRouter createRouter(AppStateNotifier appStateNotifier) {
   $supabase_google_map_library_s065pd.initializeRoutes(
     homePageWidgetName: 'supabase_google_map_library_s065pd.HomePage',
-    homePageWidgetPath: '/homePage_supabase-google-map-library-s065pd',
+    homePageWidgetPath: '/homePage',
   );
 
   return GoRouter(
@@ -52,31 +54,52 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) {
     debugLogDiagnostics: true,
     refreshListenable: appStateNotifier,
     navigatorKey: appNavigatorKey,
-    errorBuilder: (context, state) => NavBarPage(),
+    errorBuilder: (context, state) => HomescreenWidget(),
     routes: [
       FFRoute(
         name: '_initialize',
         path: '/',
-        builder: (context, _) => NavBarPage(),
+        builder: (context, _) => HomescreenWidget(),
       ),
       FFRoute(
-        name: HomePageWidget.routeName,
-        path: HomePageWidget.routePath,
-        builder: (context, params) => params.isEmpty
-            ? NavBarPage(initialPage: 'HomePage')
-            : HomePageWidget(),
+        name: HomescreenWidget.routeName,
+        path: HomescreenWidget.routePath,
+        builder: (context, params) => HomescreenWidget(),
       ),
       FFRoute(
-        name: ListPagTestWidget.routeName,
-        path: ListPagTestWidget.routePath,
-        builder: (context, params) => params.isEmpty
-            ? NavBarPage(initialPage: 'ListPagTest')
-            : ListPagTestWidget(),
+        name: MenuLoginWidget.routeName,
+        path: MenuLoginWidget.routePath,
+        builder: (context, params) => MenuLoginWidget(),
       ),
       FFRoute(
-        name: TestHaiWidget.routeName,
-        path: TestHaiWidget.routePath,
-        builder: (context, params) => TestHaiWidget(),
+        name: MenuSettingsWidget.routeName,
+        path: MenuSettingsWidget.routePath,
+        builder: (context, params) => MenuSettingsWidget(),
+      ),
+      FFRoute(
+        name: PopupMarkierungAngeklicktWidget.routeName,
+        path: PopupMarkierungAngeklicktWidget.routePath,
+        builder: (context, params) => PopupMarkierungAngeklicktWidget(),
+      ),
+      FFRoute(
+        name: PopupAlleMarkierungenButtonWidget.routeName,
+        path: PopupAlleMarkierungenButtonWidget.routePath,
+        builder: (context, params) => PopupAlleMarkierungenButtonWidget(),
+      ),
+      FFRoute(
+        name: PopupMarkierungHinzufgenButtonWidget.routeName,
+        path: PopupMarkierungHinzufgenButtonWidget.routePath,
+        builder: (context, params) => PopupMarkierungHinzufgenButtonWidget(),
+      ),
+      FFRoute(
+        name: PopupEigeneMarkierungAufrufenWidget.routeName,
+        path: PopupEigeneMarkierungAufrufenWidget.routePath,
+        builder: (context, params) => PopupEigeneMarkierungAufrufenWidget(),
+      ),
+      FFRoute(
+        name: FotoErstellenWidget.routeName,
+        path: FotoErstellenWidget.routePath,
+        builder: (context, params) => FotoErstellenWidget(),
       ),
       FFRoute(
         name: $supabase_google_map_library_s065pd.HomePageWidget.routeName,
