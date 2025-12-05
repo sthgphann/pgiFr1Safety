@@ -12,3 +12,4 @@ export '/way_r/popup_eigene_markierung_aufrufen/popup_eigene_markierung_aufrufen
     show PopupEigeneMarkierungAufrufenWidget;
 export '/way_r/foto_erstellen/foto_erstellen_widget.dart'
     show FotoErstellenWidget;
+export '/way_r/test_page/test_page_widget.dart' show TestPageWidget;

@@ -218,8 +218,8 @@ dynamic deserializeParam<T>(
       case ParamType.SupabaseRow:
         final data = json.decode(param) as Map<String, dynamic>;
         switch (T) {
-          case DemoRow:
-            return DemoRow(data);
+          case PlaceRow:
+            return PlaceRow(data);
           default:
             return null;
         }

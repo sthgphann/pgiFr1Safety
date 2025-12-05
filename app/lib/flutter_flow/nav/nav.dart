@@ -102,6 +102,11 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) {
         builder: (context, params) => FotoErstellenWidget(),
       ),
       FFRoute(
+        name: TestPageWidget.routeName,
+        path: TestPageWidget.routePath,
+        builder: (context, params) => TestPageWidget(),
+      ),
+      FFRoute(
         name: $supabase_google_map_library_s065pd.HomePageWidget.routeName,
         path: $supabase_google_map_library_s065pd.HomePageWidget.routePath,
         builder: (context, params) =>
