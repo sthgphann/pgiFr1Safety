@@ -1,6 +1,7 @@
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
 import 'dart:ui';
+import '/index.dart';
 import 'package:ff_theme/flutter_flow/flutter_flow_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -299,13 +300,23 @@ class _PopupAlleMarkierungenButtonWidgetState
                                       topRight: Radius.circular(0.0),
                                     ),
                                   ),
-                                  child: ClipRRect(
-                                    borderRadius: BorderRadius.circular(8.0),
-                                    child: Image.network(
-                                      'https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/name-ro9jo7/assets/gvagdc1c82vn/Schlie%C3%9Fen_Button_Popup.png',
-                                      width: 30.0,
-                                      height: 30.0,
-                                      fit: BoxFit.none,
+                                  child: InkWell(
+                                    splashColor: Colors.transparent,
+                                    focusColor: Colors.transparent,
+                                    hoverColor: Colors.transparent,
+                                    highlightColor: Colors.transparent,
+                                    onTap: () async {
+                                      context.pushNamed(
+                                          HomescreenWidget.routeName);
+                                    },
+                                    child: ClipRRect(
+                                      borderRadius: BorderRadius.circular(8.0),
+                                      child: Image.network(
+                                        'https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/name-ro9jo7/assets/gvagdc1c82vn/Schlie%C3%9Fen_Button_Popup.png',
+                                        width: 30.0,
+                                        height: 30.0,
+                                        fit: BoxFit.none,
+                                      ),
                                     ),
                                   ),
                                 ),

@@ -1,5 +1,4 @@
 import '/components/add_marker_widget.dart';
-import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
 import 'dart:ui';
@@ -49,6 +48,18 @@ class _HomescreenWidgetState extends State<HomescreenWidget> {
       child: Scaffold(
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
+        floatingActionButton: FloatingActionButton(
+          onPressed: () async {
+            context.pushNamed(TestPageWidget.routeName);
+          },
+          backgroundColor: FlutterFlowTheme.of(context).tertiary,
+          elevation: 8.0,
+          child: Icon(
+            Icons.notification_important_sharp,
+            color: FlutterFlowTheme.of(context).info,
+            size: 24.0,
+          ),
+        ),
         body: SafeArea(
           top: true,
           child: Stack(
@@ -184,8 +195,15 @@ class _HomescreenWidgetState extends State<HomescreenWidget> {
                                 highlightColor: Colors.transparent,
                                 onTap: () async {
                                   context.pushNamed(
-                                      PopupAlleMarkierungenButtonWidget
-                                          .routeName);
+                                    PopupAlleMarkierungenButtonWidget.routeName,
+                                    extra: <String, dynamic>{
+                                      kTransitionInfoKey: TransitionInfo(
+                                        hasTransition: true,
+                                        transitionType:
+                                            PageTransitionType.bottomToTop,
+                                      ),
+                                    },
+                                  );
                                 },
                                 child: ClipRRect(
                                   borderRadius: BorderRadius.circular(8.0),
@@ -205,23 +223,14 @@ class _HomescreenWidgetState extends State<HomescreenWidget> {
                           mainAxisAlignment: MainAxisAlignment.end,
                           crossAxisAlignment: CrossAxisAlignment.end,
                           children: [
-                            Container(
-                              width: 60.0,
-                              height: 60.0,
-                              decoration: BoxDecoration(
-                                color: FlutterFlowTheme.of(context).primary,
-                                borderRadius: BorderRadius.circular(50.0),
-                              ),
-                              child: FlutterFlowIconButton(
-                                borderRadius: 8.0,
-                                buttonSize: 2.0,
-                                fillColor: Colors.transparent,
-                                icon: Icon(
-                                  Icons.add,
-                                  color: FlutterFlowTheme.of(context).info,
-                                  size: 50.0,
-                                ),
-                                onPressed: () async {
+                            Align(
+                              alignment: AlignmentDirectional(0.0, 0.0),
+                              child: InkWell(
+                                splashColor: Colors.transparent,
+                                focusColor: Colors.transparent,
+                                hoverColor: Colors.transparent,
+                                highlightColor: Colors.transparent,
+                                onTap: () async {
                                   await showModalBottomSheet(
                                     isScrollControlled: true,
                                     backgroundColor: Colors.transparent,
@@ -246,6 +255,20 @@ class _HomescreenWidgetState extends State<HomescreenWidget> {
                                     },
                                   ).then((value) => safeSetState(() {}));
                                 },
+                                child: Container(
+                                  width: 60.0,
+                                  height: 60.0,
+                                  decoration: BoxDecoration(
+                                    color: FlutterFlowTheme.of(context).primary,
+                                    borderRadius: BorderRadius.circular(50.0),
+                                  ),
+                                  child: Icon(
+                                    Icons.add,
+                                    color: FlutterFlowTheme.of(context)
+                                        .primaryText,
+                                    size: 50.0,
+                                  ),
+                                ),
                               ),
                             ),
                           ].divide(SizedBox(width: 60.0)),
@@ -283,13 +306,30 @@ class _HomescreenWidgetState extends State<HomescreenWidget> {
                       decoration: BoxDecoration(
                         color: FlutterFlowTheme.of(context).secondaryBackground,
                       ),
-                      child: ClipRRect(
-                        borderRadius: BorderRadius.circular(8.0),
-                        child: Image.network(
-                          'https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/name-ro9jo7/assets/bnmjw92cvmor/Men%C3%BC_Symbol.png',
-                          width: 48.0,
-                          height: 48.0,
-                          fit: BoxFit.none,
+                      child: InkWell(
+                        splashColor: Colors.transparent,
+                        focusColor: Colors.transparent,
+                        hoverColor: Colors.transparent,
+                        highlightColor: Colors.transparent,
+                        onTap: () async {
+                          context.pushNamed(
+                            MenuLoginWidget.routeName,
+                            extra: <String, dynamic>{
+                              kTransitionInfoKey: TransitionInfo(
+                                hasTransition: true,
+                                transitionType: PageTransitionType.leftToRight,
+                              ),
+                            },
+                          );
+                        },
+                        child: ClipRRect(
+                          borderRadius: BorderRadius.circular(8.0),
+                          child: Image.network(
+                            'https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/name-ro9jo7/assets/bnmjw92cvmor/Men%C3%BC_Symbol.png',
+                            width: 48.0,
+                            height: 48.0,
+                            fit: BoxFit.none,
+                          ),
                         ),
                       ),
                     ),

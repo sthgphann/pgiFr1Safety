@@ -1,8 +1,10 @@
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
 import 'dart:ui';
+import '/index.dart';
 import 'package:ff_theme/flutter_flow/flutter_flow_theme.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 import 'popup_markierung_hinzufgen_button_model.dart';
@@ -29,6 +31,11 @@ class _PopupMarkierungHinzufgenButtonWidgetState
   void initState() {
     super.initState();
     _model = createModel(context, () => PopupMarkierungHinzufgenButtonModel());
+
+    // On page load action.
+    SchedulerBinding.instance.addPostFrameCallback((_) async {
+      context.pushNamed(HomescreenWidget.routeName);
+    });
 
     _model.textController1 ??= TextEditingController();
     _model.textFieldFocusNode1 ??= FocusNode();
@@ -305,13 +312,23 @@ class _PopupMarkierungHinzufgenButtonWidgetState
                                       topRight: Radius.circular(0.0),
                                     ),
                                   ),
-                                  child: ClipRRect(
-                                    borderRadius: BorderRadius.circular(8.0),
-                                    child: Image.network(
-                                      'https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/name-ro9jo7/assets/gvagdc1c82vn/Schlie%C3%9Fen_Button_Popup.png',
-                                      width: 30.0,
-                                      height: 30.0,
-                                      fit: BoxFit.none,
+                                  child: InkWell(
+                                    splashColor: Colors.transparent,
+                                    focusColor: Colors.transparent,
+                                    hoverColor: Colors.transparent,
+                                    highlightColor: Colors.transparent,
+                                    onTap: () async {
+                                      context.pushNamed(
+                                          HomescreenWidget.routeName);
+                                    },
+                                    child: ClipRRect(
+                                      borderRadius: BorderRadius.circular(8.0),
+                                      child: Image.network(
+                                        'https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/name-ro9jo7/assets/gvagdc1c82vn/Schlie%C3%9Fen_Button_Popup.png',
+                                        width: 30.0,
+                                        height: 30.0,
+                                        fit: BoxFit.none,
+                                      ),
                                     ),
                                   ),
                                 ),
